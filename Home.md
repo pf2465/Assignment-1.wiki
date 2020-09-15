@@ -14,5 +14,5 @@ The final result will be left in the documentation folder
 In conclusion, this work had a positive ending, for the reason that the result I was waiting for was how it turned out.
 # Future work:
 In the future, I hope to continue using the Publisher application to continue improving and to achieve better results than I have done for this task.
-* References:
+# References:
 No references were used
